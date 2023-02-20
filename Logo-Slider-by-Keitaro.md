@@ -2,7 +2,7 @@ Welcome to the Wiki of the Logo Slider by Keitaro.
 
 ## About
 
-Logo Slider by Keitaro is a WordPress plugin that allows for creating logo slider blocks in WordPress. Many customization options are available for complete control over the slider look and feel.
+[Logo Slider by Keitaro](https://github.com/keitaroinc/keitaro-logo-slider) is a WordPress plugin that allows for creating logo slider blocks in WordPress. Many customization options are available for complete control over the slider look and feel.
 
 ## Features
 
