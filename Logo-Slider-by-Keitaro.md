@@ -35,7 +35,14 @@ Title Options includes the following settings:
 
 If you don't want to see a slider title, just uncheck "Show Title".
 
-### Logos per Slide
+### Logo Options
+
+Each slider can have an infinite number of logo images, which can be added through the standard Media Library flow. The user can either upload a new set of logo images from scratch or add logo images within the existing gallery. 
+
+The total amount of logos in the slider gallery, determines the maximum number of logos per slide.
+
+Aside from the "Logos per Slide" control, there are options for setting the maximum width and height of the logo images. Since the setting is based on the slider Unit, there are plenty of combinations for precise control of the sizing of the logo images.
+
 ### Colors
 
 ## Default Options
