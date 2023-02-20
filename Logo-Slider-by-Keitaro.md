@@ -1,4 +1,4 @@
-Welcome to the Wiki of the Logo Slider by Keitaro.
+Welcome to the Logo Slider by Keitaro Wiki. It includes all relevant information about usage, features and customization options.
 
 ## About
 
