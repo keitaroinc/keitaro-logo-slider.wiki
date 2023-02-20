@@ -14,9 +14,17 @@ Slider Options include a setting for the slider unit. This unit is used while ca
 
 Based on the initial Unit, things might look bigger or smaller on the screen.
 
+### Transitions
+
+The slider transition control allows for setting the slide transition effect. The following three options are available.
+
+- Slide
+- Fade
+- Slide + Fade 
+
 ### Title
 
-Each logo slider block can have a custom title element. The title is editable by the user as a usual text element in WordPress. The title is tied to a set of options, that become visible once "Show Title" is checked.
+Each slider block can have a custom title element. The title is editable by the user as a standard text element in WordPress. The title is tied to a set of options, that become available upon checking "Show Title".
 
 Title Options includes the following settings:
 
@@ -25,11 +33,12 @@ Title Options includes the following settings:
 - **Blur Background** - set a backdrop blur filter to the title element block
 - **Blur Size** - set the amount of backdrop blur
 
-If you don't want to see slider title and anything that goes with it, just uncheck "Show Title".
+If you don't want to see a slider title, just uncheck "Show Title".
 
-### Transitions
 ### Logos per Slide
 ### Colors
+
+## Default Options
 
 ## How to use
 
