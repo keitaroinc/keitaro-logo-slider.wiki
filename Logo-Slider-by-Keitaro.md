@@ -37,7 +37,7 @@ If you don't want to see a slider title, just uncheck "Show Title".
 
 ### Logo Options
 
-Each slider can have an infinite number of logo images, which can be added through the standard Media Library flow. The user can either upload a new set of logo images from scratch or add logo images within the existing gallery. 
+Each slider can have an infinite number of logo images, which can be added through the standard [Media Library](https://wordpress.org/documentation/article/media-library-screen/) flow. The user can either upload a new set of logo images from scratch or add logo images within the existing gallery. 
 
 The total amount of logos in the slider gallery, determines the maximum number of logos per slide.
 
