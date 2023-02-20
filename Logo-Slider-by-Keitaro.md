@@ -10,7 +10,7 @@ All available features and customization options are noted below.
 
 ### Unit
 
-Slider Options include a setting for the slider unit. This unit is used while calculating the size of the elements within the slider. The user can select between Pixels, the font size of the parent element (em) or the font size of the root element (rem).
+Slider Options include a setting for the slider unit. This unit is used while calculating the size of the elements within the slider. The user can select between Pixels (`px`), the font size of the parent element (`em`) or the font size of the root element (`rem`).
 
 Based on the initial Unit, things might look bigger or smaller on the screen.
 
