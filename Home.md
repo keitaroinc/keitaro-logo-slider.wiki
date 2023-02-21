@@ -8,6 +8,8 @@ All available features and customization options are noted below.
 
 # Features
 
+![Screenshot from 2023-02-21 13-16-57](https://user-images.githubusercontent.com/359855/220343777-817629e3-27cc-4d38-99f5-418a7f3f1416.png)
+
 ## Unit
 
 Slider Options include a setting for the slider unit. This unit is used while calculating the size of the elements within the slider. The user can select between Pixels (`px`), the font size of the parent element (`em`) or the font size of the root element (`rem`).
@@ -26,6 +28,8 @@ Slides can have different transition effects. The slider transition control allo
 
 Each slider block can have a custom title element. The title is editable by the user as a standard text element in WordPress. It is also tied to a set of options, that become available upon checking "Show Title".
 
+![Screenshot from 2023-02-21 13-23-06](https://user-images.githubusercontent.com/359855/220344119-8d39cfbb-23b5-4ac8-8fd7-cbad12f3c993.png)
+
 Title Options includes the following settings:
 
 - **Padding** - set padding to all four sides of the title element block
@@ -37,6 +41,8 @@ If you don't want to see a slider title, just uncheck "Show Title".
 
 ## Logo Options
 
+![Screenshot from 2023-02-21 13-17-20](https://user-images.githubusercontent.com/359855/220343269-b270705b-5a9f-4ed8-95a3-d923bb874125.png)
+
 Each slider can have an infinite number of logo images, which can be added through the standard [Media Library](https://wordpress.org/documentation/article/media-library-screen/) flow. The user can either upload a new set of logo images from scratch or add logo images within the existing gallery. 
 
 The total amount of logos in the slider gallery, determines the maximum number of logos per slide.
@@ -44,6 +50,8 @@ The total amount of logos in the slider gallery, determines the maximum number o
 Aside from the "Logos per Slide" control, there are options for setting the **maximum width** and **maximum height** of the logo images. Since the setting is based on the slider Unit, there are plenty of combinations for precise control over the sizing of the logo images.
 
 ## Colors
+
+![Screenshot from 2023-02-21 13-17-53](https://user-images.githubusercontent.com/359855/220343646-8780bc11-ae03-4326-a455-e531019c7edd.png)
 
 In terms of color customization, the slider offers two options. The user can customize the background color of the slider container, as well as the color of the slide control arrow. These custom colors can also be translucent. 
 
