@@ -45,7 +45,7 @@ Aside from the "Logos per Slide" control, there are options for setting the maxi
 
 ### Colors
 
-In terms of color customization, the slider offers the option to set a custom color on the slider container background, as well as the slide control arrow. These custom colors can also be translucent. 
+In terms of color customization, the slider offers two options. The user can customize the background color of the slider container, as well as the color of the slide control arrow. These custom colors can also be translucent. 
 
 ## Default Options
 
