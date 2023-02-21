@@ -1,6 +1,6 @@
 Welcome to the [Logo Slider by Keitaro](https://github.com/keitaroinc/keitaro-logo-slider) Wiki. It includes all the relevant information about usage, features and customization options.
 
-## About
+## Introduction
 
 [Logo Slider by Keitaro](https://github.com/keitaroinc/keitaro-logo-slider) is a WordPress plugin that allows for creating logo slider (carousel) blocks in WordPress. These blocks can contain unlimited number of logo images with custom ordering, multiple slides, custom background color, custom slider arrows color and more.
 
@@ -16,7 +16,7 @@ Based on the initial Unit, things might look bigger or smaller on the screen.
 
 ### Transitions
 
-The slider transition control allows for setting the slide transition effect. The following three options are available.
+Slides can have different transition effects. The slider transition control allows for setting the preferred slide transition effect. The following three options are available.
 
 - Slide
 - Fade
@@ -24,7 +24,7 @@ The slider transition control allows for setting the slide transition effect. Th
 
 ### Title
 
-Each slider block can have a custom title element. The title is editable by the user as a standard text element in WordPress. The title is tied to a set of options, that become available upon checking "Show Title".
+Each slider block can have a custom title element. The title is editable by the user as a standard text element in WordPress. It is also tied to a set of options, that become available upon checking "Show Title".
 
 Title Options includes the following settings:
 
