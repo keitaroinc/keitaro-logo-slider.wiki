@@ -88,6 +88,8 @@ You can add one or multiple sliders per page. Each slider has a unique identifie
 
 Sometimes when changes are made to the core features of the plugin, existing blocks created with an older version, might appear to have errors in the Edit screen. The error is usually: `This block contains unexpected or invalid content.` If that is the case, clicking the `Attempt Block Recovery` button should do the trick and restore the slider block. Remember to save the changes upon the recovery!
 
+In very rare cases, Attempt Block Recovery might not be sufficient and you might need to recreate the block from scratch.
+
 # Contributions
 
 If you're interested in contributing, feel free to fork the repository and submit a Pull Request. 
