@@ -92,6 +92,11 @@ Once the plugin is activated, you can find Logo Slider by Keitaro in the block i
 
 You can add one or multiple sliders per page. Each slider has a unique identifier and should work independently of the others.
 
+# Technology Stack
+
+- [Bootstrap](https://getbootstrap.com/docs/5.2/getting-started/introduction/) 5.2.3
+- [WordPress Scripts](https://www.npmjs.com/package/@wordpress/scripts) 25.4.0
+
 # Troubleshooting
 
 Sometimes when changes are made to the core features of the plugin, existing blocks created with an older version, might appear to have errors in the Edit screen. The error is usually: `This block contains unexpected or invalid content.` If that is the case, clicking the `Attempt Block Recovery` button should do the trick and restore the slider block. Remember to save the changes upon the recovery!
