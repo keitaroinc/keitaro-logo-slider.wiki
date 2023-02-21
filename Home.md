@@ -90,6 +90,8 @@ Sometimes when changes are made to the core features of the plugin, existing blo
 
 In very rare cases, Attempt Block Recovery might not be sufficient and you might need to recreate the block from scratch.
 
+If you notice anything issue, please [report it](https://github.com/keitaroinc/keitaro-latest-content/issues) on GitHub.
+
 # Contributions
 
-If you're interested in contributing, feel free to fork the repository and submit a Pull Request. 
+If you're interested in contributing, feel free to fork the repository and submit a [Pull Request](https://github.com/keitaroinc/keitaro-logo-slider/pulls). 
