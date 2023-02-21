@@ -82,10 +82,12 @@ Download the latest stable version of the Logo Slider from GitHub and install it
 
 Once the plugin is activated, you can find Logo Slider by Keitaro in the block inserter list and you can add it to any content block.
 
+You can add one or multiple sliders per page. Each slider has a unique identifier and should work independently of the others.
+
 # Troubleshooting
 
-WIP
+Sometimes when changes are made to the core features of the plugin, existing blocks created with an older version, might appear to have errors in the Edit screen. The error is usually: `This block contains unexpected or invalid content.` If that is the case, clicking on the "Attempt Block Recovery" button should restore the slider block. Remember to save the changes upon the recovery!
 
 # Contributions
 
-WIP
+If you're interested in contributing, feel free to fork the repository and submit a Pull Request. 
