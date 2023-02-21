@@ -47,7 +47,34 @@ Aside from the "Logos per Slide" control, there are options for setting the maxi
 
 In terms of color customization, the slider offers two options. The user can customize the background color of the slider container, as well as the color of the slide control arrow. These custom colors can also be translucent. 
 
-# Default Options
+# Default Settings
+
+- Title: `Trusted by`
+
+## Slider Options
+
+- Unit: `rem`
+- Transition: `Slide + Fade`
+- Transition Interval (milliseconds): `5000`
+- Show Title: `true`
+
+## Logo Options
+
+- Logos per Slide: `3`
+- Maximum Logo Width: `5`
+- Maximum Logo Height: `5`
+
+## Color Options
+
+- Slider Background: `#ffffff`
+- Arrow Color: `#ffffff`
+
+## Title Options
+
+- Padding: `1`
+- Top Position: `0`
+- Blur Background: `true`
+- Blur Size: `1`
 
 # How to use
 
