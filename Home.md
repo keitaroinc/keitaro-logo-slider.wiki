@@ -1,5 +1,7 @@
 Welcome to the [Logo Slider by Keitaro](https://github.com/keitaroinc/keitaro-logo-slider) Wiki. It includes all the relevant information about usage, features and customization options.
 
+![keitaro-logo-slider-cover](https://user-images.githubusercontent.com/359855/220407689-f7eeba16-050e-446d-8149-60146911e1f9.png)
+
 # Introduction
 
 [Logo Slider by Keitaro](https://github.com/keitaroinc/keitaro-logo-slider) is a WordPress plugin that allows for creating logo slider (carousel) blocks in WordPress. These blocks can contain unlimited number of logo images with custom ordering, multiple slides, custom background color, custom slider arrows color and more.
