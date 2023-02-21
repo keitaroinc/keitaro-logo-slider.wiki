@@ -1,20 +1,20 @@
 Welcome to the [Logo Slider by Keitaro](https://github.com/keitaroinc/keitaro-logo-slider) Wiki. It includes all the relevant information about usage, features and customization options.
 
-## Introduction
+# Introduction
 
 [Logo Slider by Keitaro](https://github.com/keitaroinc/keitaro-logo-slider) is a WordPress plugin that allows for creating logo slider (carousel) blocks in WordPress. These blocks can contain unlimited number of logo images with custom ordering, multiple slides, custom background color, custom slider arrows color and more.
 
 All available features and customization options are noted below.
 
-## Features
+# Features
 
-### Unit
+## Unit
 
 Slider Options include a setting for the slider unit. This unit is used while calculating the size of the elements within the slider. The user can select between Pixels (`px`), the font size of the parent element (`em`) or the font size of the root element (`rem`).
 
 Based on the initial Unit, things might look bigger or smaller on the screen.
 
-### Transitions
+## Transitions
 
 Slides can have different transition effects. The slider transition control allows for setting the preferred slide transition effect. The following three options are available.
 
@@ -22,7 +22,7 @@ Slides can have different transition effects. The slider transition control allo
 - Fade
 - Slide + Fade 
 
-### Title
+## Title
 
 Each slider block can have a custom title element. The title is editable by the user as a standard text element in WordPress. It is also tied to a set of options, that become available upon checking "Show Title".
 
@@ -35,7 +35,7 @@ Title Options includes the following settings:
 
 If you don't want to see a slider title, just uncheck "Show Title".
 
-### Logo Options
+## Logo Options
 
 Each slider can have an infinite number of logo images, which can be added through the standard [Media Library](https://wordpress.org/documentation/article/media-library-screen/) flow. The user can either upload a new set of logo images from scratch or add logo images within the existing gallery. 
 
@@ -43,20 +43,20 @@ The total amount of logos in the slider gallery, determines the maximum number o
 
 Aside from the "Logos per Slide" control, there are options for setting the maximum width and height of the logo images. Since the setting is based on the slider Unit, there are plenty of combinations for precise control over the sizing of the logo images.
 
-### Colors
+## Colors
 
 In terms of color customization, the slider offers two options. The user can customize the background color of the slider container, as well as the color of the slide control arrow. These custom colors can also be translucent. 
 
-## Default Options
+# Default Options
 
-## How to use
-
-WIP
-
-## Troubleshooting
+# How to use
 
 WIP
 
-## Contributions
+# Troubleshooting
+
+WIP
+
+# Contributions
 
 WIP
