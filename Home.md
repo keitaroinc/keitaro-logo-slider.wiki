@@ -1,6 +1,6 @@
 Welcome to the [Logo Slider by Keitaro](https://github.com/keitaroinc/keitaro-logo-slider) Wiki. It includes all the relevant information about usage, features and customization options.
 
-![keitaro-logo-slider-cover](https://user-images.githubusercontent.com/359855/220407689-f7eeba16-050e-446d-8149-60146911e1f9.png)
+![keitaro-logo-slider-cover](https://user-images.githubusercontent.com/359855/220409150-92380362-9452-448b-a766-53d1b4f32069.png)
 
 # Introduction
 
