@@ -78,7 +78,7 @@ In terms of color customization, the slider offers two options. The user can cus
 
 # How to use
 
-Download the latest stable version of the Logo Slider from GitHub and install it in WordPress. Activate the plugin, afterwards.
+Download the latest [stable release](https://github.com/keitaroinc/keitaro-logo-slider/releases) from GitHub and install it in WordPress. Activate the plugin, afterwards.
 
 Once the plugin is activated, you can find Logo Slider by Keitaro in the block inserter list and you can add it to any content block.
 
