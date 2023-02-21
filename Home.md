@@ -41,7 +41,7 @@ Each slider can have an infinite number of logo images, which can be added throu
 
 The total amount of logos in the slider gallery, determines the maximum number of logos per slide.
 
-Aside from the "Logos per Slide" control, there are options for setting the maximum width and height of the logo images. Since the setting is based on the slider Unit, there are plenty of combinations for precise control over the sizing of the logo images.
+Aside from the "Logos per Slide" control, there are options for setting the **maximum width** and **maximum height** of the logo images. Since the setting is based on the slider Unit, there are plenty of combinations for precise control over the sizing of the logo images.
 
 ## Colors
 
@@ -78,7 +78,9 @@ In terms of color customization, the slider offers two options. The user can cus
 
 # How to use
 
-WIP
+Download the latest stable version of the Logo Slider from GitHub and install it in WordPress. Activate the plugin, afterwards.
+
+Once the plugin is activated, you can search for the Logo Slider by Keitaro block in the available block inserter list and add it to any content block.
 
 # Troubleshooting
 
